@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cost Control Sheet</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f9f9f9;
+            color: #222;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            background: #ffffff;
+            width: 100%;
+            max-width: 650px;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        .meta-info {
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+        }
+
+        .meta-info div {
+            margin-bottom: 4px;
+        }
+
+        .meta-info strong {
+            color: #111;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 8px;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 8px 0;
+        }
+
+        th {
+            border-bottom: 1px solid #ccc;
+            font-weight: bold;
+            color: #111;
+        }
+
+        td.amount {
+            text-align: right;
+        }
+
+        th.amount {
+            text-align: right;
+        }
+
+        .total-row td {
+            font-weight: bold;
+            border-top: 1px solid #ccc;
+            padding-top: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Cost Control Sheet</h2>
+
+    <div class="meta-info">
+        <div><strong>Product:</strong> Churros Bread Roll with Free Chocolate Sauce</div>
+        <div><strong>Package Size:</strong> 5 pieces per package</div>
+        <div><strong>Production Yield:</strong> 50 packages</div>
+    </div>
+
+    <h3>Production Cost</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Particulars</th>
+                <th class="amount">Amount (₱)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Packaging</td>
+                <td class="amount">298.00</td>
+            </tr>
+            <tr>
+                <td>Ingredients</td>
+                <td class="amount">688.00</td>
+            </tr>
+            <tr class="total-row">
+                <td>Total Production Cost</td>
+                <td class="amount">986.00</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Cost Analysis</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Description</th>
+                <th>Computation</th>
+                <th class="amount">Amount (₱)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Cost per Package</td>
+                <td>₱986 ÷ 50</td>
+                <td class="amount">₱19.72</td>
+            </tr>
+            <tr>
+                <td>Selling Price per Package</td>
+                <td>—</td>
+                <td class="amount">₱50.00</td>
+            </tr>
+            <tr>
+                <td>Profit per Package</td>
+                <td>₱50.00 - ₱19.72</td>
+                <td class="amount">₱30.28</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Sales Summary</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Description</th>
+                <th class="amount">Amount (₱)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Number of Packages</td>
+                <td class="amount">50</td>
+            </tr>
+            <tr>
+                <td>Selling Price per Package</td>
+                <td class="amount">50.00</td>
+            </tr>
+            <tr>
+                <td>Total Sales</td>
+                <td class="amount">2,500.00</td>
+            </tr>
+            <tr class="total-row">
+                <td>Total Profit</td>
+                <td class="amount">1,514.00</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
